@@ -1,0 +1,36 @@
+use "helpers.rbplz"
+
+counter = 0
+name = "Jimmy"
+name -- rightHalf
+pr(name, rightHalf)
+
+indexed = "Jimmy"
+indexed --(3) finalLetter
+pr(indexed, finalLetter)
+
+numbers = [1, 2, 3]
+copied = numbers
+numbers[0] = 99
+pr(numbers)
+pr(copied)
+
+calculate(input1, input2) <
+    global counter
+    counter = counter + 1
+    ret input1 + input2
+>
+
+saved = calculate
+pr(saved(20, 22))
+pr(apply(multiply, 6, 7))
+
+f(i in 0..3) <
+    pr(i)
+>
+
+*(("a" == "a") @ (1 != 2)) <
+    pr("comparisons work")
+> el <
+    pr("comparison failed")
+>

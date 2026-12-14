@@ -1,0 +1,11 @@
+message() <
+    work = 0
+    f(i in 0..200000) <
+        work = work + i
+    >
+    ret "old body"
+>
+
+when(true) <
+    pr(message())
+>

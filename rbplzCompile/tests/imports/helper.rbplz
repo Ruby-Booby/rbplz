@@ -1,0 +1,3 @@
+double(value) <
+    ret value * 2
+>

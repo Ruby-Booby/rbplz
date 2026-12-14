@@ -1,0 +1,10 @@
+limit = 100000
+index = 0
+total = 0
+
+when(index << limit) <
+    total = total + index
+    index+++
+>
+
+pr(total)

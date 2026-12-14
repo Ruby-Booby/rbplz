@@ -1,0 +1,7 @@
+artifacts/
+.tools/
+.idea/
+.vscode/
+*.rbx
+*.exe
+*.pdb

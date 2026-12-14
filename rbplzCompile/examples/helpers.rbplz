@@ -1,0 +1,7 @@
+multiply(left, right) <
+    ret left * right
+>
+
+apply(operation, left, right) <
+    ret operation(left, right)
+>
