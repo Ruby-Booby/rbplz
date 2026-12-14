@@ -8,18 +8,17 @@ Phase 1 is partially complete and its completion gate has not passed. Windows
 builds, native tests, and repeatable performance measurements pass. Linux
 artifacts cross-build successfully and have valid ELF
 headers, but Linux execution was not tested because WSL or another Linux host is
-not installed. The workspace is not a Git repository, so there is no existing
-history from which to create a clean security branch or trigger CI on every
-change.
+not installed. At the time of recording, the workspace was not a Git repository;
+that limitation has since been resolved. A remote CI workflow is still absent.
 
 No later phase should be started until those limitations are accepted or fixed.
 
 ## Scope decision
 
-The user explicitly moved all network implementation to a separate project.
-This compiler project will not implement peer transport, messaging, routing,
-network cryptography, Tor, crawling, or remote protocols. Local hot-reload IPC
-remains in scope because it is part of the current compiler/runtime.
+Network implementation is intentionally maintained as a separate project. This
+compiler project will not implement peer transport, messaging, routing, network
+cryptography, Tor, crawling, or remote protocols. Local hot-reload IPC remains
+in scope because it is part of the current compiler/runtime.
 
 ## Components inspected
 

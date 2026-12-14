@@ -10,9 +10,9 @@ UndefinedBehaviorSanitizer pass with no findings in the enabled compiler and
 runtime cases. Linux artifacts cross-build with warnings treated as errors, but
 cannot be executed or sanitized because no Linux environment is installed.
 
-Phase 1 also still lacks a repository baseline and clean security branch because
-Git has no configured author identity. Those facts prevent an honest global
-phase-complete claim.
+At the time of recording, the project lacked a repository baseline and configured
+author identity. The repository limitation has since been resolved; missing Linux
+execution evidence still prevents a global phase-complete claim.
 
 No network, Tor, crawling, routing, messaging, or remote-protocol code was
 changed. Local hot-reload thread lifetime was changed only where required to

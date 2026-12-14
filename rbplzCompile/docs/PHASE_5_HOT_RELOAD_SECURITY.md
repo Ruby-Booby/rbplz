@@ -86,8 +86,8 @@ or sanitizer-process failure rather than hidden.
   random token per developer session and do not store it in source or scripts.
 - Release signing, key storage, rotation, and revocation require an established
   cryptographic library and belong to the later cryptography/supply-chain work.
-- The workspace is not yet backed by a remote CI system, and Linux cross-builds
-  have not been executed.
+- No remote CI workflow is configured, and Linux cross-builds have not been
+  executed on a Linux host.
 
 The Windows Phase 5 completion requirement passes. The global cross-platform
 phase remains unverified until Linux execution evidence exists.

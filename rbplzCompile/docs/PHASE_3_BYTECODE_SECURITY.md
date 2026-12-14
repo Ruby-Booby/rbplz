@@ -115,5 +115,4 @@ The Windows requirement that invalid bytecode cannot bypass validation or gain
 ordinary host access passes. The complete Phase 3 checklist does not pass because
 artifact signing, authenticated update verification, and Linux execution remain
 unverified or missing. Phase 4 compiler/import hardening subsequently proceeded
-under explicit user authorization while these platform and signing limitations
-remained recorded.
+with these platform and signing limitations recorded.

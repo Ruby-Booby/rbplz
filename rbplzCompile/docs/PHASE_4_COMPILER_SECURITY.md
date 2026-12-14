@@ -91,8 +91,8 @@ All listed Windows checks passed:
 
 Windows and Linux compiler artifacts build successfully. Linux execution,
 sanitizers, and Windows-to-Linux output comparison remain unavailable because no
-Linux environment is installed. The workspace is not a Git repository, so
-branch and commit provenance are also unavailable.
+Linux environment is installed. At the time of recording, branch and commit
+provenance were unavailable; the project is now maintained in Git.
 
 ## Files modified or added
 

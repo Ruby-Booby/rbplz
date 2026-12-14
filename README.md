@@ -9,6 +9,13 @@ The project is built around explicit semantics, small deployable artifacts,
 defensive input handling, and a narrow boundary between ordinary language code
 and privileged host operations.
 
+## Project purpose
+
+RBPLZ is a personal hobby project created for fun. It is not a commercial
+product, paid engagement, employer-sponsored project, or official project of any
+organization. Nothing in this repository represents a deployed service or a
+production commitment. The future network documents are design notes only.
+
 ## At a glance
 
 | Area | Current implementation |

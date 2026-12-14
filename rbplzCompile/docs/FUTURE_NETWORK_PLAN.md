@@ -1,6 +1,10 @@
 # RBPLZ future security and network-readiness plan
 
-Updated: 2026-11-24
+Updated: 2026-12-14
+
+This is a planning document for a personal hobby project created for fun. It
+does not describe a deployed network, commercial product, or production
+commitment. No network implementation is included in this repository.
 
 ## Main objective
 

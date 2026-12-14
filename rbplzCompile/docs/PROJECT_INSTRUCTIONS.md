@@ -1,6 +1,12 @@
 # RBPLZ project instructions
 
-Updated: 2026-11-24
+Updated: 2026-12-14
+
+## Project status
+
+RBPLZ is a personal hobby project created for fun. It is not a commercial,
+employer-sponsored, or organization-owned project. These instructions describe
+local engineering goals, not a production commitment.
 
 ## Objective
 

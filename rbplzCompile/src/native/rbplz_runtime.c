@@ -375,7 +375,7 @@ static Value execute_function(Runtime *runtime, RbFunction *function, Value *arg
             case RB_OP_JUMP: frame.instruction = instruction.a; continue;
             case RB_OP_JUMP_IF_FALSE: { Value condition = stack_pop(&frame); bool result = as_boolean(runtime, condition, "condition"); value_release(condition); if (!result && !runtime->error) { frame.instruction = instruction.a; continue; } break; }
             case RB_OP_RETURN: returned = stack_pop(&frame); did_return = true; goto finished;
-            case RB_OP_CALL_INTRINSIC: runtime_error(runtime, "This built-in is only available inside the controlled agent runtime."); stack_push(&frame, value_none()); break;
+            case RB_OP_CALL_INTRINSIC: runtime_error(runtime, "This built-in is only available inside a controlled host runtime."); stack_push(&frame, value_none()); break;
             default: runtime_error(runtime, "Unknown bytecode instruction."); break;
         }
         frame.instruction++;

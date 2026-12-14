@@ -176,29 +176,15 @@ Nested array reads work. For now, indexed assignment must directly target a vari
 
 Compile errors report the source path, line, and column. Runtime errors report a compact numeric source-file identifier plus line and column without embedding source paths or function names in the program executable.
 
-## Trusted agent built-ins
+## Reserved host built-ins
 
-The compiler recognizes a fixed native-agent surface including `model_train`,
-`model_eval`, `model_grow`, `model_generate`, `attention_train`, `attention_eval`,
-`attention_test`, `attention_promote`, `corpus_sync_tor`, `corpus_retrieve`, candidate staging,
-queued messages, goal logging, and confined workspace I/O. These calls compile into ordinary rbplz
-bytecode, but a normal executable has no host authority and raises a runtime error.
-Only `rbplza` supplies implementations.
+The compiler retains a fixed privileged-intrinsic catalog for source and bytecode
+compatibility with controlled host experiments. A normal packaged executable has
+no host authority and rejects these calls at runtime. This repository does not
+include a privileged host, model, training system, dataset, internet client, or
+network service.
 
-This split keeps goal/training policy in rbplz while numerical kernels remain fast.
-Model names refer to checksum-protected state managed by the host; rbplz never
-receives a raw pointer or native object. Architecture growth adds both width and
-zero-initialized residual layers and can extend the context window. Existing
-positions are shifted and rescaled so predictions are unchanged until later
-training. `corpus_retrieve(query, maximumCharacters)` searches only the training
-partition of the cleaned local corpus; validation and final-test documents are
-never returned.
-
-The `attention_*` calls operate on a separate checksummed token model. The fixed
-RBPLZ tokenizer always falls back to raw byte tokens, so arbitrary UTF-8 and binary
-input round-trip exactly. RBPLZ owns the attention candidate loop, while the
-trusted host confines tensor operations, corpus partitions, tests, and atomic
-promotion.
-
-`rbplzc image source.rbplz -o program.rbx` emits a bytecode image for a separate
-host process without packaging it as an executable.
+`rbplzc image source.rbplz -o program.rbx` emits a bytecode image for a separately
+implemented host without packaging it as an executable. Any future host must
+provide its own capability checks and isolation boundary; recognizing an
+intrinsic name does not grant authority.
